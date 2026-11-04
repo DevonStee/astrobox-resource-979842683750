@@ -27,9 +27,9 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.0.3",
-      "file_name": "downloads/Nixie Tube.bin",
-      "versionCode": 3,
+      "version": "0.0.4",
+      "file_name": "downloads/Nixie Tube.face",
+      "versionCode": 4,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -42,13 +42,17 @@
         {
           "version": "0.0.3",
           "content": "表盘图片换成不压缩的新固件格式：修复首次亮屏卡顿，手环 11 不再黑屏"
+        },
+        {
+          "version": "0.0.4",
+          "content": "统一内外边框线宽与圆角，调整数字框留白和底部电量引线比例，提高蜂窝网格可见度。"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "0.0.3",
-      "file_name": "downloads/Nixie Tube.bin",
-      "versionCode": 3,
+      "version": "0.0.4",
+      "file_name": "downloads/Nixie Tube.face",
+      "versionCode": 4,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -61,13 +65,17 @@
         {
           "version": "0.0.3",
           "content": "表盘图片换成不压缩的新固件格式：修复首次亮屏卡顿，手环 11 不再黑屏"
+        },
+        {
+          "version": "0.0.4",
+          "content": "统一内外边框线宽与圆角，调整数字框留白和底部电量引线比例，提高蜂窝网格可见度。"
         }
       ]
     },
     "xmb11": {
-      "version": "0.0.3",
-      "file_name": "downloads/Nixie Tube.bin",
-      "versionCode": 3,
+      "version": "0.0.4",
+      "file_name": "downloads/Nixie Tube.face",
+      "versionCode": 4,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -80,13 +88,17 @@
         {
           "version": "0.0.3",
           "content": "表盘图片换成不压缩的新固件格式：修复首次亮屏卡顿，手环 11 不再黑屏"
+        },
+        {
+          "version": "0.0.4",
+          "content": "统一内外边框线宽与圆角，调整数字框留白和底部电量引线比例，提高蜂窝网格可见度。"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "0.0.3",
-      "file_name": "downloads/Nixie Tube.bin",
-      "versionCode": 3,
+      "version": "0.0.4",
+      "file_name": "downloads/Nixie Tube.face",
+      "versionCode": 4,
       "updatelogs": [
         {
           "version": "0.0.1",
@@ -99,6 +111,10 @@
         {
           "version": "0.0.3",
           "content": "表盘图片换成不压缩的新固件格式：修复首次亮屏卡顿，手环 11 不再黑屏"
+        },
+        {
+          "version": "0.0.4",
+          "content": "统一内外边框线宽与圆角，调整数字框留白和底部电量引线比例，提高蜂窝网格可见度。"
         }
       ]
     }
