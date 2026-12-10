@@ -120,6 +120,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "NIXIE TUBE",
+        "description": "[Note⚠️]: Go in through the entry in the AstroBox app (on any platform). Don't open Afdian and buy there directly.\n\n[Also note⚠️]: AstroBox and Afdian are two separate platforms. Make sure to link Afdian in AstroBox~ That way the redemption code is linked automatically after purchase~\n\nFour stacked layers of metal mesh show the time, with ignition and carry afterglow on screen-on; the pins at the bottom show the battery\n\nrebuild — flickering Nixie tube, band face. NIXIE TUBE — Nixie tube fa... \n\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
